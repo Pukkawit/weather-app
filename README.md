@@ -41,7 +41,7 @@ A modern, responsive weather dashboard that provides real-time weather informati
 
 ### 🚀 Live Demo
 
-### 🔗 View Live Demo <!-- Add your deployment URL here -->
+#### 🔗 [View Live Demo](https://weather-app-lilac-rho-14.vercel.app) <!-- Add your deployment URL here -->
 
 ## 🛠️ Technologies Used
 
@@ -61,8 +61,8 @@ A modern, responsive weather dashboard that provides real-time weather informati
 
 ```bash
 
-git clone https://github.com/yourusername/weather-dashboard.git
-cd weather-dashboard
+git clone https://github.com/pukkawit/weather-app.git
+cd weather-app
 
 ```
 
@@ -103,14 +103,14 @@ appid=YOUR_API_KEY_HERE
 
 ### Primary Weather Data: Open-Meteo
 
-- **URL**: [URL](https://open-meteo.com/)
+- **URL**: [OPEN METEO](https://open-meteo.com/)
 - **Cost**: Completely free
 - **Features**: Current weather, forecasts, no API key needed
 - **Limits**: None for reasonable use
 
 ### Geocoding: Open-Meteo Geocoding
 
-- **URL**: [URL](https://geocoding-api.open-meteo.com/)
+- **URL**: [OPEN METEO](https://geocoding-api.open-meteo.com/)
 - **Cost**: Free
 - **Features**: City name to coordinates conversion
 
@@ -207,7 +207,7 @@ visibility: data.visibility, // Add visibility
 1. Push code to GitHub repository
 2. Go to Settings > Pages
 3. Select source branch (main/master)
-4. Your app will be live at: `https://yourusername.github.io/weather-dashboard`
+4. Your app will be live at: `https://yourusername.github.io/weather-app`
 
 ### Netlify (Free)
 
