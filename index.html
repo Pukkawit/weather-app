@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+    <title>Weather Dashboard</title>
+    <!-- Add Leaflet CSS and JS for free interactive maps -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🌤️ Weather Dashboard</h1>
+        <p>Real-time weather information and forecasts</p>
+      </header>
+
+      <div class="search-container">
+        <div class="search-box">
+          <input
+            type="text"
+            id="locationInput"
+            placeholder="Enter city name..."
+          />
+          <button onclick="searchWeather()">Search</button>
+        </div>
+      </div>
+
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Fetching weather data...</p>
+      </div>
+
+      <div class="dashboard" id="dashboard">
+        <div class="main-weather">
+          <div class="weather-icon" id="weatherIcon">☀️</div>
+          <div class="temperature" id="temperature">24°C</div>
+          <div class="location" id="location">New York, NY</div>
+          <div class="weather-details">
+            <div class="detail-item">
+              <div class="detail-label">Feels Like</div>
+              <div class="detail-value" id="feelsLike">26°C</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-label">Humidity</div>
+              <div class="detail-value" id="humidity">65%</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-label">Wind Speed</div>
+              <div class="detail-value" id="windSpeed">12 km/h</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-label">UV Index</div>
+              <div class="detail-value" id="uvIndex">6</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar">
+          <div class="weather-map">
+            <div class="map-placeholder">
+              🗺️ Interactive Weather Map<br />
+              <small>Radar & Satellite View</small>
+            </div>
+          </div>
+
+          <div class="alerts">
+            <div class="alert-title">⚠️ Weather Alerts</div>
+            <div id="alertContent">No active alerts for your area</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="forecast" id="forecast">
+        <!-- Forecast days will be populated by JavaScript -->
+      </div>
+    </div>
+
+    <footer>
+      Developed by Pukkawit @ 2024 -
+      <script>
+        document.write(new Date().getFullYear());
+      </script>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
